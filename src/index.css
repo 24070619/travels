@@ -1,0 +1,74 @@
+@import "tailwindcss";
+/* HERO / MAIN HEADINGS */
+@font-face {
+  font-family: "InterTight";
+  src: url("./assets/fonts/InterTight-VariableFont_wght-Catr4txt.ttf")
+    format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+/* ACCENT / DECORATIVE WORDS */
+@font-face {
+  font-family: "KranaFat";
+  src: url("./assets/fonts/Krana_Fat_A-D-zvZGJ.otf")
+    format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* SUBTITLES / TAGLINES */
+@font-face {
+  font-family: "DesMontilles";
+  src: url("./assets/fonts/DesMontilles-Regular-BIRcalhG.woff")
+    format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: "Bubblegum Sans", sans-serif;
+  font-weight: 400;
+  background-color: #948fe1;
+}
+
+/* Hide scrollbar but keep scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE & Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
+
+.input-themed {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-color: #fff;
+  outline: none;
+  font-size: 14px;
+}
+
+.input-themed:focus {
+  border-color: #000;
+}
+
+
+@keyframes nudge {
+  0%, 100% { transform: translateY(-50%) translateX(0); }
+  50% { transform: translateY(-50%) translateX(6px); }
+}
+/* Global text selection */
+::selection {
+  background-color: #facc15; /* yellow-400 */
+  color: #ffffff;
+}
+
+::-moz-selection {
+  background-color: #facc15;
+  color: #ffffff;
+}
